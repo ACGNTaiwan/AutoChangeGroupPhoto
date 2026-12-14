@@ -20,11 +20,9 @@
     chalk "^2.0.0"
     js-tokens "^4.0.0"
 
-"@babel/runtime@^7.7.2":
-  version "7.20.6"
-  resolved "https://registry.yarnpkg.com/@babel/runtime/-/runtime-7.20.6.tgz#facf4879bfed9b5326326273a64220f099b0fce3"
-  dependencies:
-    regenerator-runtime "^0.13.11"
+"@borewit/text-codec@^0.2.3":
+  version "0.2.3"
+  resolved "https://registry.yarnpkg.com/@borewit/text-codec/-/text-codec-0.2.3.tgz#f5675fe4eae610670bbb635c6b75c6a4dd41ed73"
 
 "@colors/colors@1.5.0":
   version "1.5.0"
@@ -66,264 +64,316 @@
   version "1.2.1"
   resolved "https://registry.npmjs.org/@humanwhocodes/object-schema/-/object-schema-1.2.1.tgz"
 
-"@jimp/bmp@^0.16.2":
-  version "0.16.2"
-  resolved "https://registry.yarnpkg.com/@jimp/bmp/-/bmp-0.16.2.tgz#3982879b10626fc8cf1b4ab8627158bad142ec9d"
+"@jimp/core@2.3.1":
+  version "2.3.1"
+  resolved "https://registry.yarnpkg.com/@jimp/core/-/core-2.3.1.tgz#1880dcf24ccd43189beeba542c2038b33ce12e43"
   dependencies:
-    "@babel/runtime" "^7.7.2"
-    "@jimp/utils" "^0.16.2"
-    bmp-js "^0.1.0"
-
-"@jimp/core@^0.16.2":
-  version "0.16.2"
-  resolved "https://registry.yarnpkg.com/@jimp/core/-/core-0.16.2.tgz#4f8e83a4af76a60610e794362d1deb5afaa03353"
-  dependencies:
-    "@babel/runtime" "^7.7.2"
-    "@jimp/utils" "^0.16.2"
-    any-base "^1.1.0"
-    buffer "^5.2.0"
+    "@jimp/file-ops" "2.3.1"
+    "@jimp/types" "2.3.1"
+    "@jimp/utils" "2.3.1"
+    buffer "^6.0.3"
     exif-parser "^0.1.12"
-    file-type "^9.0.0"
-    load-bmfont "^1.3.1"
-    mkdirp "^0.5.1"
-    phin "^2.9.1"
-    pixelmatch "^4.0.2"
-    tinycolor2 "^1.4.1"
+    file-type "^22.3.0"
+    mime "3"
+    pako "^1.0.11"
 
-"@jimp/custom@^0.16.2":
-  version "0.16.2"
-  resolved "https://registry.yarnpkg.com/@jimp/custom/-/custom-0.16.2.tgz#e1ba6874551dd4d748825680c3a16bb7cd3595b6"
+"@jimp/diff@2.3.1":
+  version "2.3.1"
+  resolved "https://registry.yarnpkg.com/@jimp/diff/-/diff-2.3.1.tgz#595dafdbad4de412c2176c920b0fe0f2b2c7dc69"
   dependencies:
-    "@babel/runtime" "^7.7.2"
-    "@jimp/core" "^0.16.2"
+    "@jimp/plugin-resize" "2.3.1"
+    "@jimp/types" "2.3.1"
+    "@jimp/utils" "2.3.1"
+    zod "^4.6.7"
 
-"@jimp/gif@^0.16.2":
-  version "0.16.2"
-  resolved "https://registry.yarnpkg.com/@jimp/gif/-/gif-0.16.2.tgz#c049cf0fc781233aca418f130f8664c4cbab64c1"
-  dependencies:
-    "@babel/runtime" "^7.7.2"
-    "@jimp/utils" "^0.16.2"
-    gifwrap "^0.9.2"
-    omggif "^1.0.9"
+"@jimp/file-ops@2.3.1":
+  version "2.3.1"
+  resolved "https://registry.yarnpkg.com/@jimp/file-ops/-/file-ops-2.3.1.tgz#829b4800250fcb4d76854c4c3db1cce56abec599"
 
-"@jimp/jpeg@^0.16.2":
-  version "0.16.2"
-  resolved "https://registry.yarnpkg.com/@jimp/jpeg/-/jpeg-0.16.2.tgz#1060cff9700d08802a0932a397cfb61a34b1d058"
-  dependencies:
-    "@babel/runtime" "^7.7.2"
-    "@jimp/utils" "^0.16.2"
-    jpeg-js "^0.4.2"
+"@jimp/image-q@2.3.1":
+  version "2.3.1"
+  resolved "https://registry.yarnpkg.com/@jimp/image-q/-/image-q-2.3.1.tgz#20b877d9e71e94ff8281be69d64ee297c6971659"
 
-"@jimp/plugin-blit@^0.16.2":
-  version "0.16.2"
-  resolved "https://registry.yarnpkg.com/@jimp/plugin-blit/-/plugin-blit-0.16.2.tgz#65e683f3f2860a59999b6af068efde3625f86cf7"
-  dependencies:
-    "@babel/runtime" "^7.7.2"
-    "@jimp/utils" "^0.16.2"
+"@jimp/jpeg-js@2.3.1":
+  version "2.3.1"
+  resolved "https://registry.yarnpkg.com/@jimp/jpeg-js/-/jpeg-js-2.3.1.tgz#bd497d962695a353b0f9935bcbfa6d5253c05959"
 
-"@jimp/plugin-blur@^0.16.2":
-  version "0.16.2"
-  resolved "https://registry.yarnpkg.com/@jimp/plugin-blur/-/plugin-blur-0.16.2.tgz#05533c19973a16feb037d175bb77e4532f144e45"
+"@jimp/js-bmp@2.3.1":
+  version "2.3.1"
+  resolved "https://registry.yarnpkg.com/@jimp/js-bmp/-/js-bmp-2.3.1.tgz#105b206dc45766bd7b01022fead2ff2245888de7"
   dependencies:
-    "@babel/runtime" "^7.7.2"
-    "@jimp/utils" "^0.16.2"
+    "@jimp/core" "2.3.1"
+    "@jimp/image-q" "2.3.1"
+    "@jimp/types" "2.3.1"
+    "@jimp/utils" "2.3.1"
+    bmp-ts "^1.2.0"
 
-"@jimp/plugin-circle@^0.16.2":
-  version "0.16.2"
-  resolved "https://registry.yarnpkg.com/@jimp/plugin-circle/-/plugin-circle-0.16.2.tgz#f66c7b8562ccced02688612f548b76952b14ab70"
+"@jimp/js-gif@2.3.1":
+  version "2.3.1"
+  resolved "https://registry.yarnpkg.com/@jimp/js-gif/-/js-gif-2.3.1.tgz#5c8f05d8aa6d1182e2b80cc0f8e55cf27bc29c21"
   dependencies:
-    "@babel/runtime" "^7.7.2"
-    "@jimp/utils" "^0.16.2"
+    "@jimp/core" "2.3.1"
+    "@jimp/types" "2.3.1"
+    buffer "^6.0.3"
 
-"@jimp/plugin-color@^0.16.2":
-  version "0.16.2"
-  resolved "https://registry.yarnpkg.com/@jimp/plugin-color/-/plugin-color-0.16.2.tgz#925d3b2fa41807c7119197bdf9c5694d92efe3be"
+"@jimp/js-ico@2.3.1":
+  version "2.3.1"
+  resolved "https://registry.yarnpkg.com/@jimp/js-ico/-/js-ico-2.3.1.tgz#a81bdc6f9a5e6e416d93cf370daf28e9a2887b1a"
   dependencies:
-    "@babel/runtime" "^7.7.2"
-    "@jimp/utils" "^0.16.2"
-    tinycolor2 "^1.4.1"
+    "@jimp/js-png" "2.3.1"
+    "@jimp/plugin-resize" "2.3.1"
+    "@jimp/types" "2.3.1"
+    bmp-ts "^1.2.0"
+    buffer "^6.0.3"
 
-"@jimp/plugin-contain@^0.16.2":
-  version "0.16.2"
-  resolved "https://registry.yarnpkg.com/@jimp/plugin-contain/-/plugin-contain-0.16.2.tgz#e5cf5ca7cc3eec1306cb1b92dbd2a1fad6146a94"
+"@jimp/js-jpeg@2.3.1":
+  version "2.3.1"
+  resolved "https://registry.yarnpkg.com/@jimp/js-jpeg/-/js-jpeg-2.3.1.tgz#07663d479bd0af1a752226c1fa560491178c2966"
   dependencies:
-    "@babel/runtime" "^7.7.2"
-    "@jimp/utils" "^0.16.2"
+    "@jimp/core" "2.3.1"
+    "@jimp/jpeg-js" "2.3.1"
+    "@jimp/types" "2.3.1"
 
-"@jimp/plugin-cover@^0.16.2":
-  version "0.16.2"
-  resolved "https://registry.yarnpkg.com/@jimp/plugin-cover/-/plugin-cover-0.16.2.tgz#c4aadfaad718a14838219889936ad39a18021df4"
+"@jimp/js-png@2.3.1":
+  version "2.3.1"
+  resolved "https://registry.yarnpkg.com/@jimp/js-png/-/js-png-2.3.1.tgz#b594427a5218c0072c21d2ecbe96e15c8da49c01"
   dependencies:
-    "@babel/runtime" "^7.7.2"
-    "@jimp/utils" "^0.16.2"
+    "@jimp/core" "2.3.1"
+    "@jimp/pngjs" "2.3.1"
+    "@jimp/types" "2.3.1"
 
-"@jimp/plugin-crop@^0.16.2":
-  version "0.16.2"
-  resolved "https://registry.yarnpkg.com/@jimp/plugin-crop/-/plugin-crop-0.16.2.tgz#2dd716b93a865b839143016acac53681d85362c3"
+"@jimp/js-tiff@2.3.1":
+  version "2.3.1"
+  resolved "https://registry.yarnpkg.com/@jimp/js-tiff/-/js-tiff-2.3.1.tgz#560e5552b221850eb891ca429c8a4353e7f5e982"
   dependencies:
-    "@babel/runtime" "^7.7.2"
-    "@jimp/utils" "^0.16.2"
+    "@jimp/core" "2.3.1"
+    "@jimp/types" "2.3.1"
+    buffer "^6.0.3"
+    utif2 "^4.1.0"
 
-"@jimp/plugin-displace@^0.16.2":
-  version "0.16.2"
-  resolved "https://registry.yarnpkg.com/@jimp/plugin-displace/-/plugin-displace-0.16.2.tgz#e4852c48f4b2095a4bcc61c8c1a5faa9618773ef"
+"@jimp/plugin-blit@2.3.1":
+  version "2.3.1"
+  resolved "https://registry.yarnpkg.com/@jimp/plugin-blit/-/plugin-blit-2.3.1.tgz#41b6fd28ade236ce5b6e76a8b348b63fc7378a89"
   dependencies:
-    "@babel/runtime" "^7.7.2"
-    "@jimp/utils" "^0.16.2"
+    "@jimp/types" "2.3.1"
+    "@jimp/utils" "2.3.1"
+    zod "^4.6.7"
 
-"@jimp/plugin-dither@^0.16.2":
-  version "0.16.2"
-  resolved "https://registry.yarnpkg.com/@jimp/plugin-dither/-/plugin-dither-0.16.2.tgz#e5cf77f5b0b8a4247c171b7e234c99031b6a59f3"
+"@jimp/plugin-blur@2.3.1":
+  version "2.3.1"
+  resolved "https://registry.yarnpkg.com/@jimp/plugin-blur/-/plugin-blur-2.3.1.tgz#d51bb101044d17c934addb4a0131c8eb8d31f63b"
   dependencies:
-    "@babel/runtime" "^7.7.2"
-    "@jimp/utils" "^0.16.2"
+    "@jimp/core" "2.3.1"
+    "@jimp/utils" "2.3.1"
+    zod "^4.6.7"
 
-"@jimp/plugin-fisheye@^0.16.2":
-  version "0.16.2"
-  resolved "https://registry.yarnpkg.com/@jimp/plugin-fisheye/-/plugin-fisheye-0.16.2.tgz#ec6cab102959fd67a4061e6812db6135731f7731"
+"@jimp/plugin-border@2.3.1":
+  version "2.3.1"
+  resolved "https://registry.yarnpkg.com/@jimp/plugin-border/-/plugin-border-2.3.1.tgz#31b167ba0b3960fa326273757abe67440414c999"
   dependencies:
-    "@babel/runtime" "^7.7.2"
-    "@jimp/utils" "^0.16.2"
+    "@jimp/types" "2.3.1"
+    "@jimp/utils" "2.3.1"
+    buffer "^6.0.3"
+    zod "^4.6.7"
 
-"@jimp/plugin-flip@^0.16.2":
-  version "0.16.2"
-  resolved "https://registry.yarnpkg.com/@jimp/plugin-flip/-/plugin-flip-0.16.2.tgz#3d6f5eac4a8d7d62251aba55259ecb4f8dfe42cf"
+"@jimp/plugin-circle@2.3.1":
+  version "2.3.1"
+  resolved "https://registry.yarnpkg.com/@jimp/plugin-circle/-/plugin-circle-2.3.1.tgz#25b3591c65e5ecd26514d4abbbd29584d6aa4c5a"
   dependencies:
-    "@babel/runtime" "^7.7.2"
-    "@jimp/utils" "^0.16.2"
+    "@jimp/types" "2.3.1"
+    zod "^4.6.7"
 
-"@jimp/plugin-gaussian@^0.16.2":
-  version "0.16.2"
-  resolved "https://registry.yarnpkg.com/@jimp/plugin-gaussian/-/plugin-gaussian-0.16.2.tgz#6546886e8b0acfebf285c5aabc4fea476dc54159"
+"@jimp/plugin-color@2.3.1":
+  version "2.3.1"
+  resolved "https://registry.yarnpkg.com/@jimp/plugin-color/-/plugin-color-2.3.1.tgz#51666200da12d78023e0acbf37efbcdcd9b7d84f"
   dependencies:
-    "@babel/runtime" "^7.7.2"
-    "@jimp/utils" "^0.16.2"
+    "@jimp/core" "2.3.1"
+    "@jimp/types" "2.3.1"
+    "@jimp/utils" "2.3.1"
+    buffer "^6.0.3"
+    zod "^4.6.7"
 
-"@jimp/plugin-invert@^0.16.2":
-  version "0.16.2"
-  resolved "https://registry.yarnpkg.com/@jimp/plugin-invert/-/plugin-invert-0.16.2.tgz#6ca4f7b204c5d674d093d9aa4c32bf20a924a0ee"
+"@jimp/plugin-contain@2.3.1":
+  version "2.3.1"
+  resolved "https://registry.yarnpkg.com/@jimp/plugin-contain/-/plugin-contain-2.3.1.tgz#4db2a2353ffb62a9b1b1b3ca3f6ef964101beebd"
   dependencies:
-    "@babel/runtime" "^7.7.2"
-    "@jimp/utils" "^0.16.2"
+    "@jimp/core" "2.3.1"
+    "@jimp/plugin-blit" "2.3.1"
+    "@jimp/plugin-resize" "2.3.1"
+    "@jimp/types" "2.3.1"
+    "@jimp/utils" "2.3.1"
+    zod "^4.6.7"
 
-"@jimp/plugin-mask@^0.16.2":
-  version "0.16.2"
-  resolved "https://registry.yarnpkg.com/@jimp/plugin-mask/-/plugin-mask-0.16.2.tgz#b352392bc8773f6b21b34901ed17f2bb90a8047e"
+"@jimp/plugin-cover@2.3.1":
+  version "2.3.1"
+  resolved "https://registry.yarnpkg.com/@jimp/plugin-cover/-/plugin-cover-2.3.1.tgz#17244ec10cc35dad827a1f61995f5d5423b1a9f6"
   dependencies:
-    "@babel/runtime" "^7.7.2"
-    "@jimp/utils" "^0.16.2"
+    "@jimp/core" "2.3.1"
+    "@jimp/plugin-crop" "2.3.1"
+    "@jimp/plugin-resize" "2.3.1"
+    "@jimp/types" "2.3.1"
+    zod "^4.6.7"
 
-"@jimp/plugin-normalize@^0.16.2":
-  version "0.16.2"
-  resolved "https://registry.yarnpkg.com/@jimp/plugin-normalize/-/plugin-normalize-0.16.2.tgz#e36a8ecaea6acb4711c543212863a570fe19901f"
+"@jimp/plugin-crop@2.3.1":
+  version "2.3.1"
+  resolved "https://registry.yarnpkg.com/@jimp/plugin-crop/-/plugin-crop-2.3.1.tgz#70d592c384233451ccf3f8bce22d3a3c0bc5f342"
   dependencies:
-    "@babel/runtime" "^7.7.2"
-    "@jimp/utils" "^0.16.2"
+    "@jimp/core" "2.3.1"
+    "@jimp/types" "2.3.1"
+    "@jimp/utils" "2.3.1"
+    buffer "^6.0.3"
+    zod "^4.6.7"
 
-"@jimp/plugin-print@^0.16.2":
-  version "0.16.2"
-  resolved "https://registry.yarnpkg.com/@jimp/plugin-print/-/plugin-print-0.16.2.tgz#8873338941498997cb2a0d2820e9d58d7c03ba61"
+"@jimp/plugin-displace@2.3.1":
+  version "2.3.1"
+  resolved "https://registry.yarnpkg.com/@jimp/plugin-displace/-/plugin-displace-2.3.1.tgz#f737b405a8a4d6c979f0af66e3dc5b176f289904"
   dependencies:
-    "@babel/runtime" "^7.7.2"
-    "@jimp/utils" "^0.16.2"
-    load-bmfont "^1.4.0"
+    "@jimp/types" "2.3.1"
+    "@jimp/utils" "2.3.1"
+    zod "^4.6.7"
 
-"@jimp/plugin-resize@^0.16.2":
-  version "0.16.2"
-  resolved "https://registry.yarnpkg.com/@jimp/plugin-resize/-/plugin-resize-0.16.2.tgz#7bcca41d9959667fb1e6e87bd6073ce0dbc43bc4"
+"@jimp/plugin-dither@2.3.1":
+  version "2.3.1"
+  resolved "https://registry.yarnpkg.com/@jimp/plugin-dither/-/plugin-dither-2.3.1.tgz#b20f628b1ed6c0786e4a86d5b3d1cb3e7547a93d"
   dependencies:
-    "@babel/runtime" "^7.7.2"
-    "@jimp/utils" "^0.16.2"
+    "@jimp/types" "2.3.1"
+    zod "^4.6.7"
 
-"@jimp/plugin-rotate@^0.16.2":
-  version "0.16.2"
-  resolved "https://registry.yarnpkg.com/@jimp/plugin-rotate/-/plugin-rotate-0.16.2.tgz#deba6956eaf1d127e91389c53d5c6f59ef80d17f"
+"@jimp/plugin-draw@2.3.1":
+  version "2.3.1"
+  resolved "https://registry.yarnpkg.com/@jimp/plugin-draw/-/plugin-draw-2.3.1.tgz#29d42dc516a7a17ec25a8204c8feb55d6d3d1cc1"
   dependencies:
-    "@babel/runtime" "^7.7.2"
-    "@jimp/utils" "^0.16.2"
+    "@jimp/types" "2.3.1"
+    "@jimp/utils" "2.3.1"
+    zod "^4.6.7"
 
-"@jimp/plugin-scale@^0.16.2":
-  version "0.16.2"
-  resolved "https://registry.yarnpkg.com/@jimp/plugin-scale/-/plugin-scale-0.16.2.tgz#d297e6a83f860b5e29bc5bd30ec1556561cb71ab"
+"@jimp/plugin-fisheye@2.3.1":
+  version "2.3.1"
+  resolved "https://registry.yarnpkg.com/@jimp/plugin-fisheye/-/plugin-fisheye-2.3.1.tgz#474568c28f5d3d004d683ca364e24d946291fa3b"
   dependencies:
-    "@babel/runtime" "^7.7.2"
-    "@jimp/utils" "^0.16.2"
+    "@jimp/types" "2.3.1"
+    "@jimp/utils" "2.3.1"
+    zod "^4.6.7"
 
-"@jimp/plugin-shadow@^0.16.2":
-  version "0.16.2"
-  resolved "https://registry.yarnpkg.com/@jimp/plugin-shadow/-/plugin-shadow-0.16.2.tgz#2365b0d4ade0f9641cf48b887431fe478a7ace45"
+"@jimp/plugin-flip@2.3.1":
+  version "2.3.1"
+  resolved "https://registry.yarnpkg.com/@jimp/plugin-flip/-/plugin-flip-2.3.1.tgz#0b518c42493d3795d032e1939ae649f7607abc2d"
   dependencies:
-    "@babel/runtime" "^7.7.2"
-    "@jimp/utils" "^0.16.2"
+    "@jimp/types" "2.3.1"
+    buffer "^6.0.3"
+    zod "^4.6.7"
 
-"@jimp/plugin-threshold@^0.16.2":
-  version "0.16.2"
-  resolved "https://registry.yarnpkg.com/@jimp/plugin-threshold/-/plugin-threshold-0.16.2.tgz#3b851659ab1db195b2b4e6c9901f19996a086568"
+"@jimp/plugin-hash@2.3.1":
+  version "2.3.1"
+  resolved "https://registry.yarnpkg.com/@jimp/plugin-hash/-/plugin-hash-2.3.1.tgz#91edd41e46a6e57d0f136a17bce9499ab4815b62"
   dependencies:
-    "@babel/runtime" "^7.7.2"
-    "@jimp/utils" "^0.16.2"
+    "@jimp/core" "2.3.1"
+    "@jimp/js-bmp" "2.3.1"
+    "@jimp/js-jpeg" "2.3.1"
+    "@jimp/js-png" "2.3.1"
+    "@jimp/js-tiff" "2.3.1"
+    "@jimp/plugin-resize" "2.3.1"
+    "@jimp/types" "2.3.1"
+    "@jimp/utils" "2.3.1"
+    any-base "^1.1.0"
+    zod "^4.6.7"
 
-"@jimp/plugins@^0.16.2":
-  version "0.16.2"
-  resolved "https://registry.yarnpkg.com/@jimp/plugins/-/plugins-0.16.2.tgz#bba2a7247f926fe7e13e35b24ca9552b0aae4312"
+"@jimp/plugin-lut@2.3.1":
+  version "2.3.1"
+  resolved "https://registry.yarnpkg.com/@jimp/plugin-lut/-/plugin-lut-2.3.1.tgz#37e79050f63845344190b8c5f6111c493d9aef66"
   dependencies:
-    "@babel/runtime" "^7.7.2"
-    "@jimp/plugin-blit" "^0.16.2"
-    "@jimp/plugin-blur" "^0.16.2"
-    "@jimp/plugin-circle" "^0.16.2"
-    "@jimp/plugin-color" "^0.16.2"
-    "@jimp/plugin-contain" "^0.16.2"
-    "@jimp/plugin-cover" "^0.16.2"
-    "@jimp/plugin-crop" "^0.16.2"
-    "@jimp/plugin-displace" "^0.16.2"
-    "@jimp/plugin-dither" "^0.16.2"
-    "@jimp/plugin-fisheye" "^0.16.2"
-    "@jimp/plugin-flip" "^0.16.2"
-    "@jimp/plugin-gaussian" "^0.16.2"
-    "@jimp/plugin-invert" "^0.16.2"
-    "@jimp/plugin-mask" "^0.16.2"
-    "@jimp/plugin-normalize" "^0.16.2"
-    "@jimp/plugin-print" "^0.16.2"
-    "@jimp/plugin-resize" "^0.16.2"
-    "@jimp/plugin-rotate" "^0.16.2"
-    "@jimp/plugin-scale" "^0.16.2"
-    "@jimp/plugin-shadow" "^0.16.2"
-    "@jimp/plugin-threshold" "^0.16.2"
-    timm "^1.6.1"
+    "@jimp/types" "2.3.1"
+    zod "^4.6.7"
 
-"@jimp/png@^0.16.2":
-  version "0.16.2"
-  resolved "https://registry.yarnpkg.com/@jimp/png/-/png-0.16.2.tgz#45af82656aad2fde0489687a538f2af903867a1b"
+"@jimp/plugin-mask@2.3.1":
+  version "2.3.1"
+  resolved "https://registry.yarnpkg.com/@jimp/plugin-mask/-/plugin-mask-2.3.1.tgz#0ee97053f8e2d19f67fde103bdfbb3c08efe85b8"
   dependencies:
-    "@babel/runtime" "^7.7.2"
-    "@jimp/utils" "^0.16.2"
-    pngjs "^3.3.3"
+    "@jimp/types" "2.3.1"
+    zod "^4.6.7"
 
-"@jimp/tiff@^0.16.2":
-  version "0.16.2"
-  resolved "https://registry.yarnpkg.com/@jimp/tiff/-/tiff-0.16.2.tgz#613870065fe1387f6a09fe9d8230c00c35b7b640"
+"@jimp/plugin-morphology@2.3.1":
+  version "2.3.1"
+  resolved "https://registry.yarnpkg.com/@jimp/plugin-morphology/-/plugin-morphology-2.3.1.tgz#05ae2f842e5b0b3722d238e5973ca5e46f649dcb"
   dependencies:
-    "@babel/runtime" "^7.7.2"
-    utif "^2.0.1"
+    "@jimp/types" "2.3.1"
+    zod "^4.6.7"
 
-"@jimp/types@^0.16.2":
-  version "0.16.2"
-  resolved "https://registry.yarnpkg.com/@jimp/types/-/types-0.16.2.tgz#e245281495d0c92cd73174f7ac359211882288c7"
+"@jimp/plugin-print@2.3.1":
+  version "2.3.1"
+  resolved "https://registry.yarnpkg.com/@jimp/plugin-print/-/plugin-print-2.3.1.tgz#20dd70915cfec37a62e9c897ef0f211763da7134"
   dependencies:
-    "@babel/runtime" "^7.7.2"
-    "@jimp/bmp" "^0.16.2"
-    "@jimp/gif" "^0.16.2"
-    "@jimp/jpeg" "^0.16.2"
-    "@jimp/png" "^0.16.2"
-    "@jimp/tiff" "^0.16.2"
-    timm "^1.6.1"
+    "@jimp/core" "2.3.1"
+    "@jimp/js-jpeg" "2.3.1"
+    "@jimp/js-png" "2.3.1"
+    "@jimp/plugin-blit" "2.3.1"
+    "@jimp/plugin-draw" "2.3.1"
+    "@jimp/types" "2.3.1"
+    buffer "^6.0.3"
+    opentype.js "^2.0.0"
+    parse-bmfont-ascii "^1.0.6"
+    parse-bmfont-binary "^1.0.6"
+    zod "^4.6.7"
 
-"@jimp/utils@^0.16.2":
-  version "0.16.2"
-  resolved "https://registry.yarnpkg.com/@jimp/utils/-/utils-0.16.2.tgz#e78cb82c46f608b72179a31581065bf75b35166c"
+"@jimp/plugin-quantize@2.3.1":
+  version "2.3.1"
+  resolved "https://registry.yarnpkg.com/@jimp/plugin-quantize/-/plugin-quantize-2.3.1.tgz#744fe62236b86ae02c5122bcb98656e650e6075e"
   dependencies:
-    "@babel/runtime" "^7.7.2"
-    regenerator-runtime "^0.13.3"
+    "@jimp/image-q" "2.3.1"
+    buffer "^6.0.3"
+    zod "^4.6.7"
+
+"@jimp/plugin-resize@2.3.1":
+  version "2.3.1"
+  resolved "https://registry.yarnpkg.com/@jimp/plugin-resize/-/plugin-resize-2.3.1.tgz#7d43562d9da06118d588d84dc8883d1b3fa9e160"
+  dependencies:
+    "@jimp/core" "2.3.1"
+    "@jimp/types" "2.3.1"
+    buffer "^6.0.3"
+    zod "^4.6.7"
+
+"@jimp/plugin-rotate@2.3.1":
+  version "2.3.1"
+  resolved "https://registry.yarnpkg.com/@jimp/plugin-rotate/-/plugin-rotate-2.3.1.tgz#30db34a7749698c1446ebf28c14d44d7f625ed2e"
+  dependencies:
+    "@jimp/core" "2.3.1"
+    "@jimp/plugin-resize" "2.3.1"
+    "@jimp/types" "2.3.1"
+    "@jimp/utils" "2.3.1"
+    buffer "^6.0.3"
+    zod "^4.6.7"
+
+"@jimp/plugin-threshold@2.3.1":
+  version "2.3.1"
+  resolved "https://registry.yarnpkg.com/@jimp/plugin-threshold/-/plugin-threshold-2.3.1.tgz#16bcab7fab07229ec13cb3ff53ddb06f2e6d18eb"
+  dependencies:
+    "@jimp/core" "2.3.1"
+    "@jimp/plugin-color" "2.3.1"
+    "@jimp/plugin-hash" "2.3.1"
+    "@jimp/types" "2.3.1"
+    "@jimp/utils" "2.3.1"
+    zod "^4.6.7"
+
+"@jimp/pngjs@2.3.1":
+  version "2.3.1"
+  resolved "https://registry.yarnpkg.com/@jimp/pngjs/-/pngjs-2.3.1.tgz#7e1c91886bf8f6bd1eaef724a6857c2092b47a2d"
+  dependencies:
+    pako "^1.0.11"
+
+"@jimp/types@2.3.1":
+  version "2.3.1"
+  resolved "https://registry.yarnpkg.com/@jimp/types/-/types-2.3.1.tgz#5cfcfd441ae1b245692836824cc471c29f1a6fcb"
+  dependencies:
+    zod "^4.6.7"
+
+"@jimp/utils@2.3.1":
+  version "2.3.1"
+  resolved "https://registry.yarnpkg.com/@jimp/utils/-/utils-2.3.1.tgz#e12836d75c348c012547510f905b55e312f8f73d"
+  dependencies:
+    "@jimp/types" "2.3.1"
+    buffer "^6.0.3"
+    tinycolor2 "^1.6.0"
+    zod "^4.6.7"
 
 "@jridgewell/resolve-uri@^3.0.3":
   version "3.1.0"
@@ -374,6 +424,18 @@
   resolved "https://registry.yarnpkg.com/@szmarczak/http-timer/-/http-timer-5.0.1.tgz#c7c1bf1141cdd4751b0399c8fc7b8b664cd5be3a"
   dependencies:
     defer-to-connect "^2.0.1"
+
+"@tokenizer/inflate@^0.6.0":
+  version "0.6.1"
+  resolved "https://registry.yarnpkg.com/@tokenizer/inflate/-/inflate-0.6.1.tgz#33a6408929b2cac1f64165d9b35620c00b931e7e"
+  dependencies:
+    debug "^4.4.3"
+    strtok3 "^10.8.0"
+    token-types "^6.2.0"
+
+"@tokenizer/token@^0.3.0":
+  version "0.3.0"
+  resolved "https://registry.yarnpkg.com/@tokenizer/token/-/token-0.3.0.tgz#fe98a93fe789247e998c75e74e9c7c63217aa276"
 
 "@tsconfig/node10@^1.0.7":
   version "1.0.8"
@@ -650,6 +712,10 @@ base64-js@^1.0.2:
   version "1.3.1"
   resolved "https://registry.npmjs.org/base64-js/-/base64-js-1.3.1.tgz"
 
+base64-js@^1.3.1:
+  version "1.5.1"
+  resolved "https://registry.yarnpkg.com/base64-js/-/base64-js-1.5.1.tgz#1b1b440160a5bf7ad40b650f095963481903930a"
+
 bcrypt-pbkdf@^1.0.0:
   version "1.0.2"
   resolved "https://registry.npmjs.org/bcrypt-pbkdf/-/bcrypt-pbkdf-1.0.2.tgz"
@@ -679,9 +745,9 @@ blueimp-md5@^2.12.0:
   version "2.18.0"
   resolved "https://registry.npmjs.org/blueimp-md5/-/blueimp-md5-2.18.0.tgz"
 
-bmp-js@^0.1.0:
-  version "0.1.0"
-  resolved "https://registry.npmjs.org/bmp-js/-/bmp-js-0.1.0.tgz"
+bmp-ts@^1.2.0:
+  version "1.2.0"
+  resolved "https://registry.yarnpkg.com/bmp-ts/-/bmp-ts-1.2.0.tgz#f5621febfeb2728968187d0dfd4fac9bf909d04e"
 
 boolbase@^1.0.0:
   version "1.0.0"
@@ -700,16 +766,19 @@ braces@^3.0.2:
   dependencies:
     fill-range "^7.0.1"
 
-buffer-equal@0.0.1:
-  version "0.0.1"
-  resolved "https://registry.npmjs.org/buffer-equal/-/buffer-equal-0.0.1.tgz"
-
-buffer@^5.2.0, buffer@^5.5.0:
+buffer@^5.5.0:
   version "5.6.0"
   resolved "https://registry.npmjs.org/buffer/-/buffer-5.6.0.tgz"
   dependencies:
     base64-js "^1.0.2"
     ieee754 "^1.1.4"
+
+buffer@^6.0.3:
+  version "6.0.3"
+  resolved "https://registry.yarnpkg.com/buffer/-/buffer-6.0.3.tgz#2ace578459cc8fbe2a70aaa8f52ee63b6a74c6c6"
+  dependencies:
+    base64-js "^1.3.1"
+    ieee754 "^1.2.1"
 
 builtin-modules@^1.1.1:
   version "1.1.1"
@@ -935,6 +1004,12 @@ debug@^4.1.1, debug@^4.3.2, debug@^4.3.4:
   dependencies:
     ms "2.1.2"
 
+debug@^4.4.3:
+  version "4.4.3"
+  resolved "https://registry.yarnpkg.com/debug/-/debug-4.4.3.tgz#c6ae432d9bd9662582fce08709b038c58e9e3d6a"
+  dependencies:
+    ms "^2.1.3"
+
 decompress-response@^6.0.0:
   version "6.0.0"
   resolved "https://registry.npmjs.org/decompress-response/-/decompress-response-6.0.0.tgz"
@@ -1000,10 +1075,6 @@ dom-serializer@^2.0.0:
     domelementtype "^2.3.0"
     domhandler "^5.0.2"
     entities "^4.2.0"
-
-dom-walk@^0.1.0:
-  version "0.1.2"
-  resolved "https://registry.npmjs.org/dom-walk/-/dom-walk-0.1.2.tgz"
 
 domelementtype@^2.3.0:
   version "2.3.0"
@@ -1358,13 +1429,18 @@ file-entry-cache@^6.0.1:
   dependencies:
     flat-cache "^3.0.4"
 
+file-type@^22.3.0:
+  version "22.3.0"
+  resolved "https://registry.yarnpkg.com/file-type/-/file-type-22.3.0.tgz#cb5ad3c202d48e0973f4f5e3c60b180045321f52"
+  dependencies:
+    "@tokenizer/inflate" "^0.6.0"
+    strtok3 "^10.6.3"
+    token-types "^6.1.2"
+    uint8array-extras "^1.6.0"
+
 file-type@^3.9.0:
   version "3.9.0"
   resolved "https://registry.npmjs.org/file-type/-/file-type-3.9.0.tgz"
-
-file-type@^9.0.0:
-  version "9.0.0"
-  resolved "https://registry.npmjs.org/file-type/-/file-type-9.0.0.tgz"
 
 fill-range@^7.0.1:
   version "7.0.1"
@@ -1448,13 +1524,6 @@ getpass@^0.1.1:
   dependencies:
     assert-plus "^1.0.0"
 
-gifwrap@^0.9.2:
-  version "0.9.2"
-  resolved "https://registry.npmjs.org/gifwrap/-/gifwrap-0.9.2.tgz"
-  dependencies:
-    image-q "^1.1.1"
-    omggif "^1.0.10"
-
 github-from-package@0.0.0:
   version "0.0.0"
   resolved "https://registry.npmjs.org/github-from-package/-/github-from-package-0.0.0.tgz"
@@ -1481,13 +1550,6 @@ glob@^7.1.1, glob@^7.1.3:
     minimatch "^3.0.4"
     once "^1.3.0"
     path-is-absolute "^1.0.0"
-
-global@~4.3.0:
-  version "4.3.2"
-  resolved "https://registry.npmjs.org/global/-/global-4.3.2.tgz"
-  dependencies:
-    min-document "^2.19.0"
-    process "~0.5.1"
 
 globals@^13.15.0:
   version "13.18.0"
@@ -1610,13 +1672,13 @@ ieee754@^1.1.4:
   version "1.1.13"
   resolved "https://registry.npmjs.org/ieee754/-/ieee754-1.1.13.tgz"
 
+ieee754@^1.2.1:
+  version "1.2.1"
+  resolved "https://registry.yarnpkg.com/ieee754/-/ieee754-1.2.1.tgz#8eb7a10a63fff25d15a57b001586d177d1b0d352"
+
 ignore@^5.2.0:
   version "5.2.1"
   resolved "https://registry.npmjs.org/ignore/-/ignore-5.2.1.tgz"
-
-image-q@^1.1.1:
-  version "1.1.1"
-  resolved "https://registry.npmjs.org/image-q/-/image-q-1.1.1.tgz"
 
 import-fresh@^3.0.0, import-fresh@^3.2.1:
   version "3.3.0"
@@ -1663,10 +1725,6 @@ is-date-object@^1.0.1:
 is-extglob@^2.1.1:
   version "2.1.1"
   resolved "https://registry.npmjs.org/is-extglob/-/is-extglob-2.1.1.tgz"
-
-is-function@^1.0.1:
-  version "1.0.2"
-  resolved "https://registry.npmjs.org/is-function/-/is-function-1.0.2.tgz"
 
 is-glob@^4.0.0, is-glob@^4.0.1, is-glob@^4.0.3:
   version "4.0.3"
@@ -1721,19 +1779,42 @@ isstream@0.1.x, isstream@~0.1.2:
   version "0.1.2"
   resolved "https://registry.npmjs.org/isstream/-/isstream-0.1.2.tgz"
 
-jimp@^0.16.2:
-  version "0.16.2"
-  resolved "https://registry.yarnpkg.com/jimp/-/jimp-0.16.2.tgz#c03e296381ae37586e27f209d134d4596d112f7b"
+jimp@^2.3.1:
+  version "2.3.1"
+  resolved "https://registry.yarnpkg.com/jimp/-/jimp-2.3.1.tgz#bc69be20b47079cc309e48d3cb19795276b5239c"
   dependencies:
-    "@babel/runtime" "^7.7.2"
-    "@jimp/custom" "^0.16.2"
-    "@jimp/plugins" "^0.16.2"
-    "@jimp/types" "^0.16.2"
-    regenerator-runtime "^0.13.3"
-
-jpeg-js@^0.4.2:
-  version "0.4.4"
-  resolved "https://registry.yarnpkg.com/jpeg-js/-/jpeg-js-0.4.4.tgz#a9f1c6f1f9f0fa80cdb3484ed9635054d28936aa"
+    "@jimp/core" "2.3.1"
+    "@jimp/diff" "2.3.1"
+    "@jimp/js-bmp" "2.3.1"
+    "@jimp/js-gif" "2.3.1"
+    "@jimp/js-ico" "2.3.1"
+    "@jimp/js-jpeg" "2.3.1"
+    "@jimp/js-png" "2.3.1"
+    "@jimp/js-tiff" "2.3.1"
+    "@jimp/plugin-blit" "2.3.1"
+    "@jimp/plugin-blur" "2.3.1"
+    "@jimp/plugin-border" "2.3.1"
+    "@jimp/plugin-circle" "2.3.1"
+    "@jimp/plugin-color" "2.3.1"
+    "@jimp/plugin-contain" "2.3.1"
+    "@jimp/plugin-cover" "2.3.1"
+    "@jimp/plugin-crop" "2.3.1"
+    "@jimp/plugin-displace" "2.3.1"
+    "@jimp/plugin-dither" "2.3.1"
+    "@jimp/plugin-draw" "2.3.1"
+    "@jimp/plugin-fisheye" "2.3.1"
+    "@jimp/plugin-flip" "2.3.1"
+    "@jimp/plugin-hash" "2.3.1"
+    "@jimp/plugin-lut" "2.3.1"
+    "@jimp/plugin-mask" "2.3.1"
+    "@jimp/plugin-morphology" "2.3.1"
+    "@jimp/plugin-print" "2.3.1"
+    "@jimp/plugin-quantize" "2.3.1"
+    "@jimp/plugin-resize" "2.3.1"
+    "@jimp/plugin-rotate" "2.3.1"
+    "@jimp/plugin-threshold" "2.3.1"
+    "@jimp/types" "2.3.1"
+    "@jimp/utils" "2.3.1"
 
 js-sdsl@^4.1.4:
   version "4.2.0"
@@ -1805,19 +1886,6 @@ levn@^0.4.1:
   dependencies:
     prelude-ls "^1.2.1"
     type-check "~0.4.0"
-
-load-bmfont@^1.3.1, load-bmfont@^1.4.0:
-  version "1.4.1"
-  resolved "https://registry.npmjs.org/load-bmfont/-/load-bmfont-1.4.1.tgz"
-  dependencies:
-    buffer-equal "0.0.1"
-    mime "^1.3.4"
-    parse-bmfont-ascii "^1.0.3"
-    parse-bmfont-binary "^1.0.5"
-    parse-bmfont-xml "^1.1.4"
-    phin "^2.9.1"
-    xhr "^2.0.1"
-    xtend "^4.0.0"
 
 locate-path@^6.0.0:
   version "6.0.0"
@@ -1998,7 +2066,11 @@ mime-types@^2.1.12, mime-types@~2.1.19:
   dependencies:
     mime-db "1.44.0"
 
-mime@^1.3.4, mime@^1.6.0:
+mime@3:
+  version "3.0.0"
+  resolved "https://registry.yarnpkg.com/mime/-/mime-3.0.0.tgz#b374550dca3a0c18443b0c950a6a58f1931cf7a7"
+
+mime@^1.6.0:
   version "1.6.0"
   resolved "https://registry.npmjs.org/mime/-/mime-1.6.0.tgz"
 
@@ -2009,12 +2081,6 @@ mimic-response@^3.1.0:
 mimic-response@^4.0.0:
   version "4.0.0"
   resolved "https://registry.yarnpkg.com/mimic-response/-/mimic-response-4.0.0.tgz#35468b19e7c75d10f5165ea25e75a5ceea7cf70f"
-
-min-document@^2.19.0:
-  version "2.19.0"
-  resolved "https://registry.npmjs.org/min-document/-/min-document-2.19.0.tgz"
-  dependencies:
-    dom-walk "^0.1.0"
 
 minimatch@^3.0.4, minimatch@^3.0.5, minimatch@^3.1.2:
   version "3.1.2"
@@ -2030,7 +2096,7 @@ mkdirp-classic@^0.5.2, mkdirp-classic@^0.5.3:
   version "0.5.3"
   resolved "https://registry.npmjs.org/mkdirp-classic/-/mkdirp-classic-0.5.3.tgz"
 
-mkdirp@^0.5.1, mkdirp@^0.5.3:
+mkdirp@^0.5.3:
   version "0.5.5"
   resolved "https://registry.npmjs.org/mkdirp/-/mkdirp-0.5.5.tgz"
   dependencies:
@@ -2047,6 +2113,10 @@ moment@^2.24.0, moment@^2.29.4:
 ms@2.1.2, ms@^2.1.1:
   version "2.1.2"
   resolved "https://registry.npmjs.org/ms/-/ms-2.1.2.tgz"
+
+ms@^2.1.3:
+  version "2.1.3"
+  resolved "https://registry.yarnpkg.com/ms/-/ms-2.1.3.tgz#574c8138ce1d2b5861f0b44579dbadd60c6615b2"
 
 mute-stream@~0.0.4:
   version "0.0.8"
@@ -2135,10 +2205,6 @@ object.assign@^4.1.0:
     has-symbols "^1.0.1"
     object-keys "^1.1.1"
 
-omggif@^1.0.10, omggif@^1.0.9:
-  version "1.0.10"
-  resolved "https://registry.npmjs.org/omggif/-/omggif-1.0.10.tgz"
-
 once@^1.3.0, once@^1.3.1, once@^1.4.0:
   version "1.4.0"
   resolved "https://registry.npmjs.org/once/-/once-1.4.0.tgz"
@@ -2154,6 +2220,10 @@ open-graph-scraper@^5.0.1:
     got "^12.5.3"
     iconv-lite "^0.6.3"
     validator "^13.7.0"
+
+opentype.js@^2.0.0:
+  version "2.0.2"
+  resolved "https://registry.yarnpkg.com/opentype.js/-/opentype.js-2.0.2.tgz#14941ce32f43ac587f9e5686ac156e69dfe4a912"
 
 optionator@^0.9.1:
   version "0.9.1"
@@ -2188,9 +2258,9 @@ pad@*:
   dependencies:
     wcwidth "^1.0.1"
 
-pako@^1.0.5:
+pako@^1.0.11:
   version "1.0.11"
-  resolved "https://registry.npmjs.org/pako/-/pako-1.0.11.tgz"
+  resolved "https://registry.yarnpkg.com/pako/-/pako-1.0.11.tgz#6c9599d340d54dfd3946380252a35705a6b992bf"
 
 parent-module@^1.0.0:
   version "1.0.1"
@@ -2198,24 +2268,13 @@ parent-module@^1.0.0:
   dependencies:
     callsites "^3.0.0"
 
-parse-bmfont-ascii@^1.0.3:
+parse-bmfont-ascii@^1.0.6:
   version "1.0.6"
-  resolved "https://registry.npmjs.org/parse-bmfont-ascii/-/parse-bmfont-ascii-1.0.6.tgz"
+  resolved "https://registry.yarnpkg.com/parse-bmfont-ascii/-/parse-bmfont-ascii-1.0.6.tgz#11ac3c3ff58f7c2020ab22769079108d4dfa0285"
 
-parse-bmfont-binary@^1.0.5:
+parse-bmfont-binary@^1.0.6:
   version "1.0.6"
-  resolved "https://registry.npmjs.org/parse-bmfont-binary/-/parse-bmfont-binary-1.0.6.tgz"
-
-parse-bmfont-xml@^1.1.4:
-  version "1.1.4"
-  resolved "https://registry.npmjs.org/parse-bmfont-xml/-/parse-bmfont-xml-1.1.4.tgz"
-  dependencies:
-    xml-parse-from-string "^1.0.0"
-    xml2js "^0.4.5"
-
-parse-headers@^2.0.0:
-  version "2.0.3"
-  resolved "https://registry.npmjs.org/parse-headers/-/parse-headers-2.0.3.tgz"
+  resolved "https://registry.yarnpkg.com/parse-bmfont-binary/-/parse-bmfont-binary-1.0.6.tgz#d038b476d3e9dd9db1e11a0b0e53a22792b69006"
 
 parse5-htmlparser2-tree-adapter@^7.0.0:
   version "7.0.0"
@@ -2272,19 +2331,9 @@ performance-now@^2.1.0:
   version "2.1.0"
   resolved "https://registry.npmjs.org/performance-now/-/performance-now-2.1.0.tgz"
 
-phin@^2.9.1:
-  version "2.9.3"
-  resolved "https://registry.npmjs.org/phin/-/phin-2.9.3.tgz"
-
 picomatch@^2.3.1:
   version "2.3.1"
   resolved "https://registry.npmjs.org/picomatch/-/picomatch-2.3.1.tgz"
-
-pixelmatch@^4.0.2:
-  version "4.0.2"
-  resolved "https://registry.npmjs.org/pixelmatch/-/pixelmatch-4.0.2.tgz"
-  dependencies:
-    pngjs "^3.0.0"
 
 pixiv-api-client@^0.25.0:
   version "0.25.0"
@@ -2294,10 +2343,6 @@ pixiv-api-client@^0.25.0:
     blueimp-md5 "^2.12.0"
     moment "^2.24.0"
     qs "^6.2.1"
-
-pngjs@^3.0.0, pngjs@^3.3.3:
-  version "3.4.0"
-  resolved "https://registry.npmjs.org/pngjs/-/pngjs-3.4.0.tgz"
 
 prebuild-install@^7.1.1:
   version "7.1.1"
@@ -2331,10 +2376,6 @@ process-nextick-args@~2.0.0:
 process@^0.11.1:
   version "0.11.10"
   resolved "https://registry.npmjs.org/process/-/process-0.11.10.tgz"
-
-process@~0.5.1:
-  version "0.5.2"
-  resolved "https://registry.npmjs.org/process/-/process-0.5.2.tgz"
 
 prompt@^1.3.0:
   version "1.3.0"
@@ -2414,10 +2455,6 @@ readable-stream@^3.1.1, readable-stream@^3.4.0:
     inherits "^2.0.3"
     string_decoder "^1.1.1"
     util-deprecate "^1.0.1"
-
-regenerator-runtime@^0.13.11, regenerator-runtime@^0.13.3:
-  version "0.13.11"
-  resolved "https://registry.yarnpkg.com/regenerator-runtime/-/regenerator-runtime-0.13.11.tgz#f6dca3e7ceec20590d07ada785636a90cdca17f9"
 
 regexpp@^3.2.0:
   version "3.2.0"
@@ -2514,10 +2551,6 @@ safe-buffer@~5.1.0, safe-buffer@~5.1.1:
 "safer-buffer@>= 2.1.2 < 3.0.0", safer-buffer@^2.0.2, safer-buffer@^2.1.0, safer-buffer@~2.1.0:
   version "2.1.2"
   resolved "https://registry.npmjs.org/safer-buffer/-/safer-buffer-2.1.2.tgz"
-
-sax@>=0.6.0:
-  version "1.2.4"
-  resolved "https://registry.npmjs.org/sax/-/sax-1.2.4.tgz"
 
 selderee@^0.10.0:
   version "0.10.0"
@@ -2650,6 +2683,12 @@ strip-json-comments@~2.0.1:
   version "2.0.1"
   resolved "https://registry.npmjs.org/strip-json-comments/-/strip-json-comments-2.0.1.tgz"
 
+strtok3@^10.6.3, strtok3@^10.8.0:
+  version "10.10.0"
+  resolved "https://registry.yarnpkg.com/strtok3/-/strtok3-10.10.0.tgz#8792aa30917a384f0653e587ac927028cf9c14e0"
+  dependencies:
+    "@tokenizer/token" "^0.3.0"
+
 supports-color@^5.3.0:
   version "5.5.0"
   resolved "https://registry.npmjs.org/supports-color/-/supports-color-5.5.0.tgz"
@@ -2689,13 +2728,9 @@ text-table@^0.2.0:
   version "0.2.0"
   resolved "https://registry.npmjs.org/text-table/-/text-table-0.2.0.tgz"
 
-timm@^1.6.1:
-  version "1.7.0"
-  resolved "https://registry.npmjs.org/timm/-/timm-1.7.0.tgz"
-
-tinycolor2@^1.4.1:
-  version "1.4.1"
-  resolved "https://registry.npmjs.org/tinycolor2/-/tinycolor2-1.4.1.tgz"
+tinycolor2@^1.6.0:
+  version "1.6.0"
+  resolved "https://registry.yarnpkg.com/tinycolor2/-/tinycolor2-1.6.0.tgz#f98007460169b0263b97072c5ae92484ce02d09e"
 
 tinytim@0.1.1:
   version "0.1.1"
@@ -2706,6 +2741,14 @@ to-regex-range@^5.0.1:
   resolved "https://registry.npmjs.org/to-regex-range/-/to-regex-range-5.0.1.tgz"
   dependencies:
     is-number "^7.0.0"
+
+token-types@^6.1.2, token-types@^6.2.0:
+  version "6.2.0"
+  resolved "https://registry.yarnpkg.com/token-types/-/token-types-6.2.0.tgz#0c32d85bb7918555e20c9002f2abcd4e7fe74fa5"
+  dependencies:
+    "@borewit/text-codec" "^0.2.3"
+    "@tokenizer/token" "^0.3.0"
+    ieee754 "^1.2.1"
 
 tough-cookie@^2.3.3, tough-cookie@~2.5.0:
   version "2.5.0"
@@ -2812,17 +2855,21 @@ typescript@^4.9.3:
   version "4.9.3"
   resolved "https://registry.yarnpkg.com/typescript/-/typescript-4.9.3.tgz#3aea307c1746b8c384435d8ac36b8a2e580d85db"
 
+uint8array-extras@^1.6.0:
+  version "1.6.0"
+  resolved "https://registry.yarnpkg.com/uint8array-extras/-/uint8array-extras-1.6.0.tgz#ab895526255bddd698e75a02992ee73f1b112ebe"
+
 uri-js@^4.2.2:
   version "4.4.0"
   resolved "https://registry.npmjs.org/uri-js/-/uri-js-4.4.0.tgz"
   dependencies:
     punycode "^2.1.0"
 
-utif@^2.0.1:
-  version "2.0.1"
-  resolved "https://registry.npmjs.org/utif/-/utif-2.0.1.tgz"
+utif2@^4.1.0:
+  version "4.1.0"
+  resolved "https://registry.yarnpkg.com/utif2/-/utif2-4.1.0.tgz#e768d37bd619b995d56d9780b5d2b4611a3d932b"
   dependencies:
-    pako "^1.0.5"
+    pako "^1.0.11"
 
 util-deprecate@^1.0.1, util-deprecate@~1.0.1:
   version "1.0.2"
@@ -2885,34 +2932,6 @@ wrappy@1:
   version "1.0.2"
   resolved "https://registry.yarnpkg.com/wrappy/-/wrappy-1.0.2.tgz#b5243d8f3ec1aa35f1364605bc0d1036e30ab69f"
 
-xhr@^2.0.1:
-  version "2.5.0"
-  resolved "https://registry.npmjs.org/xhr/-/xhr-2.5.0.tgz"
-  dependencies:
-    global "~4.3.0"
-    is-function "^1.0.1"
-    parse-headers "^2.0.0"
-    xtend "^4.0.0"
-
-xml-parse-from-string@^1.0.0:
-  version "1.0.1"
-  resolved "https://registry.npmjs.org/xml-parse-from-string/-/xml-parse-from-string-1.0.1.tgz"
-
-xml2js@^0.4.5:
-  version "0.4.23"
-  resolved "https://registry.npmjs.org/xml2js/-/xml2js-0.4.23.tgz"
-  dependencies:
-    sax ">=0.6.0"
-    xmlbuilder "~11.0.0"
-
-xmlbuilder@~11.0.0:
-  version "11.0.1"
-  resolved "https://registry.npmjs.org/xmlbuilder/-/xmlbuilder-11.0.1.tgz"
-
-xtend@^4.0.0:
-  version "4.0.2"
-  resolved "https://registry.npmjs.org/xtend/-/xtend-4.0.2.tgz"
-
 yallist@^4.0.0:
   version "4.0.0"
   resolved "https://registry.npmjs.org/yallist/-/yallist-4.0.0.tgz"
@@ -2924,3 +2943,7 @@ yn@3.1.1:
 yocto-queue@^0.1.0:
   version "0.1.0"
   resolved "https://registry.npmjs.org/yocto-queue/-/yocto-queue-0.1.0.tgz"
+
+zod@^4.6.7:
+  version "4.6.7"
+  resolved "https://registry.yarnpkg.com/zod/-/zod-4.6.7.tgz#e806cf64a7f4e37635ce9f2f52c04c3766f75e5b"
